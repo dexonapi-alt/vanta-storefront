@@ -1,24 +1,47 @@
-# Screenshot Perfect
+# VANTA — Everyday Apparel Storefront
 
-Implement exactly the screenshot and nothing else
+> *Made for the everyday.*
 
-This project was built with [Lovable](https://lovable.dev).
+VANTA is a contemporary, minimalist e-commerce storefront for premium everyday apparel and elevated streetwear essentials. Built with a clean editorial design language—prioritizing generous whitespace, strong typography, and high-impact neutral photography.
 
-## Build with Lovable
+---
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/8f9f3d18-aa48-4b63-ab5c-ace6fc6400fb).
+## ✨ Features
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- **Editorial Commerce Experience:** Clean monochromatic layout with minimal borders and structured typography.
+- **Product Catalog & Filtering:** Collections broken down across essentials, outerwear, bottoms, and accessories with detailed specs, care guides, and sizing.
+- **Client-Side Shopping Bag:** Slide-out drawer bag with real-time price calculations, size selection, and hydration-safe local persistence.
+- **Demo Checkout Flow:** Multi-step order review, shipping estimate, and clearly labeled simulated checkout.
+- **Responsive Architecture:** Fully mobile-optimized editorial experience built with TanStack Start, Tailwind CSS, and TypeScript.
 
-## Development
+---
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## 🛠 Tech Stack
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+- **Framework:** [TanStack Start v1](https://tanstack.com/start) (Full-stack React 19)
+- **Styling:** Tailwind CSS v4
+- **Components & Icons:** Radix UI primitives & Lucide Icons
+- **Tooling:** Vite & Bun
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Ensure you have [Node.js](https://nodejs.org/) (v20+) or [Bun](https://bun.sh/) installed.
+
+### Installation
+
+```bash
+# Clone the repository
+git clone <your-repo-url>
+cd vanta-storefront
+
+# Install dependencies
+bun install
+# or: npm install
+
+# Start development server
+bun dev
+# or: npm run dev
