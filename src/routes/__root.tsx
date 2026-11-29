@@ -84,21 +84,30 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "VANTA — Made for the everyday." },
-      { name: "description", content: "Considered everyday essentials and contemporary apparel by VANTA." },
+      {
+        name: "description",
+        content: "Considered everyday essentials and contemporary apparel by VANTA.",
+      },
       { name: "author", content: "VANTA" },
       { property: "og:title", content: "VANTA — Made for the everyday." },
-      { property: "og:description", content: "Considered everyday essentials and contemporary apparel by VANTA." },
+      {
+        property: "og:description",
+        content: "Considered everyday essentials and contemporary apparel by VANTA.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      
     ],
     links: [
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "alternate icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
   }),
   shellComponent: RootShell,
@@ -127,7 +136,14 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <BagProvider><Header /><main><Outlet /></main><Footer /><BagDrawer /></BagProvider> breaks all child routes. */}
-      <BagProvider><Header /><main><Outlet /></main><Footer /><BagDrawer /></BagProvider>
+      <BagProvider>
+        <Header />
+        <main>
+          <Outlet />
+        </main>
+        <Footer />
+        <BagDrawer />
+      </BagProvider>
     </QueryClientProvider>
   );
 }

@@ -1,6 +1,6 @@
 # VANTA — Everyday Apparel Storefront
 
-> *Made for the everyday.*
+> _Made for the everyday._
 
 VANTA is a contemporary, minimalist e-commerce storefront for premium everyday apparel and elevated streetwear essentials. Built with a clean editorial design language—prioritizing generous whitespace, strong typography, and high-impact neutral photography.
 
@@ -45,3 +45,4 @@ bun install
 # Start development server
 bun dev
 # or: npm run dev
+```
