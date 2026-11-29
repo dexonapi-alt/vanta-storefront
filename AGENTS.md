@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Storefront structure
+- Keep browser-safe catalog data, bag context, reusable shopping UI, and service content in `src/features/store`; route files compose these templates to avoid duplicated shopping behavior.
+- Store only validated bag variants in browser local storage after hydration; the requested demo checkout and forms must never transmit data or imply a real transaction.
+- Reuse the seven CDN photography pointers across the catalog; disclose reference-color imagery where variant images are unavailable.
